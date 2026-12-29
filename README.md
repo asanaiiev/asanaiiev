@@ -14,7 +14,7 @@
 
 <h4 align="center">- Tools/Technologies - </h4>
 
-<h4 align="center"> Artifical Intelligence Engineering</h4>
+<h4 align="center"> ML DL</h4>
 <p align="center">
   <a href="https://pytorch.org" target="_blank">
     <img src="https://github.com/devicons/devicon/blob/master/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch"/>
@@ -24,6 +24,9 @@
   </a>
   <a href="https://scikit-learn.org" target="_blank">
     <img src="https://github.com/devicons/devicon/blob/master/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="Scikit-Learn"/>
+  </a>
+  <a href="https://huggingface.com" target="_blank">
+    <img src="https://github.com/devicons/devicon/blob/master/icons/huggingface/huggingface-original.svg" width="40" height="40" alt="Scikit-Learn"/>
   </a>
 </p>
 
