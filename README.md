@@ -77,7 +77,5 @@
     <img src="https://github.com/dekrypted/dekrypted/blob/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only">
 </p>
 
----
-
 ## Contact
 - **Telegram:** [t.me](https://t.me/asanaiiev)
